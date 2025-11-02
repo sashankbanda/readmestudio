@@ -1,0 +1,5 @@
+{
+  "name": "README Updater with AI",
+  "description": "An application to intelligently merge and update README.md files using the Gemini API.",
+  "requestFramePermissions": []
+}
